@@ -8,7 +8,7 @@ A full server side message board web application built with Node.js, Express, an
 - The app serves dynamic pages using Express routes and EJS templates
 - Deployed to a PaaS platform so the app is publicly accessible in production
 
-## 🎨 Live preview
+## 🎨 Live preview ( Non-reponsive)
 The server will take a few second to start as it'is deployed on free plan (Le serveur prendra un peu de temps pour demarer car l'app est deploye sur un plan gratuit de Render).
 [See the apllication (Voir l'application)](https://mini-message-board-t92g.onrender.com/)
 
