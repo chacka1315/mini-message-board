@@ -57,5 +57,5 @@ The server will take a few second to start as it'is deployed on free plan (Le se
 - How to deploy a full Node/Express app to a PaaS provider for public access
 - This project was my first experience using a real database and deploying a dynamic application to the web.
 
-🏁 Summary
+## 🏁 Summary
 This Mini Message Board project combines core backend skills — routing, databases, server-side rendering, persistence, and deployment — into a functional web application with real-world relevance. It demonstrates my ability to build and deploy a full server-side feature with database integration, a key skill for junior full-stack and backend roles.
